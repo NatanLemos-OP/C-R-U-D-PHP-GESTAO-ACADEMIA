@@ -1,0 +1,69 @@
+/* Estilos Gerais */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4; /* Cor de fundo */
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+}
+
+.container h1 {
+    text-align: center;
+    color: #333; /* Ou qualquer cor que prefira */
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que a largura inclua padding e borda */
+}
+.return-button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #007bff; /* Cor primária do Bootstrap */
+    color: white;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    display: block;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #007bff; /* Cor primária do Bootstrap */
+    color: white;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    
+}
+
+button:hover {
+    background-color: #0056b3; /* Cor mais escura para o hover */
+}
+
+button[type="reset"] {
+    background-color: #6c757d; /* Cor secundária para o botão de limpar */
+}

@@ -1,0 +1,47 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4; /* Cor de fundo */
+}
+
+.button-container {
+  text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 60%; /* Ajuste conforme necessário */
+}
+
+.button-container h2 {
+  color: #333; /* Cor do título */
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); /* Cria um layout responsivo de grid */
+  gap: 10px; /* Espaçamento entre os botões */
+}
+
+.button-grid a button {
+  width: 100px;
+  height: 100px;
+  padding: 10px;
+  border-radius: 50%; /* Faz os botões circulares */
+  border: none;
+  background-color: #007bff; /* Cor do botão */
+  color: white;
+  text-align: center;
+  line-height: 80px; /* Centraliza o texto verticalmente */
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button-grid a button:hover {
+  background-color: #0056b3; /* Cor do botão ao passar o mouse */
+}

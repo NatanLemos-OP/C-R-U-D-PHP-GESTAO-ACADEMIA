@@ -1,0 +1,40 @@
+/* Estilos Gerais */
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 40%;
+    height: 100vh;
+    background-color: #f4f4f4; /* Cor de fundo */
+}
+
+button.principal, .return-button {
+    width: 300%;
+    max-width: 400px; /* Limita a largura máxima do botão */
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    background-color: #007bff; /* Cor primária do Bootstrap */
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button.principal:hover, .return-button:hover {
+    background-color: #0056b3; /* Cor mais escura para o hover */
+}
+
+.return-button {
+    background-color: #6c757d; /* Cor secundária para o botão de voltar */
+}
+
+/* Adaptação para links */
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

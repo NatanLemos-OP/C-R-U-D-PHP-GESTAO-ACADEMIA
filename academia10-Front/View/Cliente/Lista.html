@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../Style/geralTabela1.css">
+    
+    <link rel="shortcut icon" href="../../img/academia.png" type="image/x-icon">
+    <title>Lista Clientes</title>
+</head>
+
+<body>
+    <h1>Lista Cliente</h1>
+    <table border="1">
+        <tr>
+            <th>IdCliente</th>
+            <th>Nome</th>
+            <th>Telefone</th>
+            <th>Mensalidade</th>
+            <th colspan="2">Ação</th>
+        </tr>
+
+
+    </table>
+    <h1>Editar Cliente</h1>
+    <form>
+
+        <input type="hidden" name="id" id="id" value="">
+        <br>
+
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" value="">
+        <br>
+
+        <label for="telefone">Telefone:</label>
+        <input type="text" name="telefone" id="telefone" value="">
+        <br>
+
+        <label for="mensalidade">Mensalidade:</label>
+        <input type="number" name="mensalidade" id="mensalidade" value="">
+        <br>
+
+        <button class="principal" type="submit">Salvar</button>
+    </form>
+    </div>
+    <style>
+        .return-button {
+            position: fixed;
+            bottom: 20px;
+            left: 95%;
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+
+    <button class="return-button" onclick="window.history.back()">Voltar</button>
+
+</body>
+<script src="../../JS/listaCliente.js"></script>
+</html>

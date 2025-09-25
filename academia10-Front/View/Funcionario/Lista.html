@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../Style/geralTabela1.css">
+
+    <link rel="shortcut icon" href="../../img/academia.png" type="image/x-icon">
+    <title>Lista Funcionários</title>
+</head>
+
+<body>
+    <h1>Lista de Funcionários</h1>
+    <table border="1" id="funcionariosTable">
+        <thead>
+            <tr>
+                <th>IdFuncionario</th>
+                <th>Nome</th>
+                <th>Salário</th>
+                <th>Horas Semanais</th>
+                <th>Número de Alunos</th>
+                <th colspan="2">Ação</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+    </table>
+
+    <h1>Editar Funcionário</h1>
+    <form id="editForm">
+
+        <input type="hidden" name="id" id="id" value="">
+        <br>
+
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" value="">
+        <br>
+
+        <label for="salario">Salário:</label>
+        <input type="number" name="salario" id="salario" value="">
+        <br>
+
+        <label for="horasSemanais">Horas Semanais:</label>
+        <input type="text" name="horasSemanais" id="horasSemanais" value="">
+        <br>
+
+        <label for="numAlunos">Número de Alunos:</label>
+        <input type="number" name="numAlunos" id="numAlunos" value="">
+        <br>
+
+        <button class="principal" type="submit">Salvar</button>
+    </form>
+
+    <style>
+        .return-button {
+            position: fixed;
+            bottom: 20px;
+            left: 95%;
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+
+    <button class="return-button" onclick="window.history.back()">Voltar</button>
+
+    <script src="../../JS/listaFuncionario.js"></script>
+</body>
+
+</html>

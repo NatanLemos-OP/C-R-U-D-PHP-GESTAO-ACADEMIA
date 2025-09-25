@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../Style/geralTabela1.css">
+    
+    <link rel="shortcut icon" href="../../img/academia.png" type="image/x-icon">
+    <title>Lista Produtos</title>
+</head>
+
+<body>
+    <h1>Lista Produtos</h1>
+    <table border="1" id="tabelaProdutos">
+        <thead>
+            <tr>
+                <th>IdProduto</th>
+                <th>Nome</th>
+                <th>Descrição</th>
+                <th>Preço</th>
+                <th>Quantidade</th>
+                <th colspan="2">Ação</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Linhas da tabela serão geradas dinamicamente pelo JavaScript -->
+        </tbody>
+    </table>
+    
+    <h1>Editar Produto</h1>
+    <form id="formEditarProduto">
+
+        <input type="hidden" name="id" id="id" value="">
+        <br>
+
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" value="">
+        <br>
+
+        <label for="descricao">Descrição:</label>
+        <input type="text" name="descricao" id="descricao" value="">
+        <br>
+
+        <label for="preco">Preço:</label>
+        <input type="number" name="preco" id="preco" step="0.01" value="">
+        <br>
+
+        <label for="quantidade">Quantidade:</label>
+        <input type="number" name="quantidade" id="quantidade" value="">
+        <br>
+
+        <button class="principal" type="submit">Salvar</button>
+    </form>
+
+    <style>
+        .return-button {
+            position: fixed;
+            bottom: 20px;
+            left: 95%;
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+
+    <button class="return-button" onclick="window.history.back()">Voltar</button>
+
+    <script src="../../JS/listaProduto.js"></script>
+</body>
+
+</html>
